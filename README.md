@@ -28,5 +28,5 @@ College predictors on v4edusolution.in:
 
 ## Contact
 
-- Phone and WhatsApp: +91 94623 63646
+- Phone and WhatsApp: +91 9462363646
 - Email: info@v4edusolution.com
